@@ -1,0 +1,24 @@
+<form (submit)="clear()">
+  <h1>User Detail</h1>
+  <div class="container">
+  <div>
+    <b>USER  ID </b> <br> <input type="text" id="type"  [(ngModel)]="mess._id" name="id"  readonly>
+
+  </div>
+  <div>
+   <b>USER  TYPE </b><br>  <input type="text" id="type"  [(ngModel)]="mess.type" name="type"  readonly>
+  </div>
+  <div>
+    <b>User Name </b> <br> <input type="text" id="username" required [(ngModel)]="mess.username" name="username" readonly> 
+  </div>
+  <div>
+    <b >Email </b> <br>  <input type="text"  id="email" required [(ngModel)]="mess.email" name="email" readonly>
+  </div>
+  <div>
+    <b >Password </b> <br> <input type="text"  id="password" required [(ngModel)]="mess.password" name="password" readonly>
+  </div>
+  <div>
+    <button type="submit" id="submit">Clear</button>
+  </div>
+</div>
+</form>

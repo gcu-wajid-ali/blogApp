@@ -1,0 +1,26 @@
+
+<form (submit)="editblog($event)" ngNativeValidate>
+    <h1>Edit Blog</h1>
+    <div class="container">
+        <div>
+          <select  id="cat" required>
+              <option value="" >Blog Category</option>
+            <option *ngFor="let c of cat"  value="{{c.category}}" >{{c.category}}</option>
+          </select>
+        </div>
+        <div>
+          <input type="text" autocomplete="off" placeholder="Blog Title" id="title" required [(ngModel)]="blog.title" name="desc" required>
+        </div>
+        <div>
+          <textarea rows="7" cols="25" id="desc" placeholder="Blog Description" required>{{blog.description}}</textarea >      
+        </div>
+        <div>
+          <button type="submit" id="submit" required>Submit</button>
+        </div>
+      </div>
+  </form>
+  
+
+  <h4>{{mess}}</h4>
+  
+  

@@ -1,0 +1,30 @@
+<form (submit)="clear()">
+    <h1>Blog Detail</h1>
+    <br>
+    <div class="container">
+    <div>
+      <b>Blog ID </b> <br> <input type="text" id="id"  [(ngModel)]="mess._id" name="id"  readonly>
+    </div>
+    <div>
+      <b>Created At </b> <br> <input type="text" id="cr"  [(ngModel)]="mess.date" name="date"  readonly>
+    </div>
+    <div>
+        <b>Category </b><br>  <input type="text" id="cat"  [(ngModel)]="cat" name="cat"  readonly>
+    </div>
+    <div>
+     <b>Author </b><br>  <input type="text" id="type"  [(ngModel)]="mess.author" name="type"  readonly>
+    </div>
+    <div>
+      <b>Author Email</b> <br> <input type="text" id="username" required [(ngModel)]="mess.mail" name="username" readonly> 
+    </div>
+    <div>
+      <b >Blog title</b> <br>  <input type="text"  id="email" required [(ngModel)]="mess.title" name="email" readonly>
+    </div>
+    <div>
+      <b >Blog Description</b> <br>  <textarea rows="7" cols="25" id="desc" placeholder="Blog Description" readonly>{{mess.description}}</textarea >   
+    </div>
+    <div>
+      <button type="submit" id="submit">Clear</button>
+    </div>
+  </div>
+  </form>

@@ -1,0 +1,16 @@
+<form (submit)="editcat($event)" ngNativeValidate>
+    <h1>Edit Category</h1>
+    <div class="container">
+    <div>
+      <input type="text" autocomplete="off" placeholder="blog catogry" id="cat"  required  [(ngModel)]="user.category" name="type">
+    </div>
+    <div>
+      <button type="submit" id="submit">Submit</button>
+    </div>
+  </div>
+  </form>
+  
+
+  <h4>{{mess}}</h4>
+  
+  

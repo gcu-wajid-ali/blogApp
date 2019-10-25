@@ -1,0 +1,29 @@
+<div class="header">
+  <h2>Blog Website</h2>
+  <hr>
+</div>
+
+<div class="row">
+  <div class="leftcolumn">
+    <div class="card" *ngFor='let blog of mess'>
+       <h3>Created At:  {{blog.date}}</h3>
+       <a routerLink="/BlogDetail/{{blog._id}}"><h2>Blog Title:  {{blog.title}}</h2></a>
+      <h4>Description:  {{blog.description}}</h4>
+      <h5>Author:  {{blog.author}}</h5>
+      <hr>
+      </div>
+
+      <button (click)="loadmore()" id="load" style="margin-left: 20px;">Load More</button>
+
+  </div>
+  <div class="rightcolumn">
+    <div class="card" >
+      <h2>Categories</h2>
+      <div *ngFor='let cate of cat'>
+        <a routerLink="/blogbycat/{{cate.category}}"><h3>{{cate.category}}</h3> </a>
+      </div>
+      <button (click)="loadmorecat()" id="load" style="margin-left: 20px;">Load More</button>   
+      
+    </div>
+  </div>
+</div>

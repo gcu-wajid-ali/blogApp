@@ -1,0 +1,55 @@
+form {
+    display: flex;
+   
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    padding: 20px;
+    background: #eee;
+    border-radius: 20px;
+}
+
+textarea,input#username, input#id,input#cr, input#cat, input#email,input#type {
+    outline: 0;
+    font-size: 20px;
+    padding: 5px 10px;
+    margin: 5px;
+    min-width: 600px;
+}
+textarea#cmnt {
+    outline: 0;
+    font-size: 15px;
+    padding: 5px 10px;
+    margin: 5px;
+    min-width: 450px;
+}
+
+
+button#submit {
+    margin: 17px;
+    padding: 17px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+button#back {
+  
+    margin: 13px;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+}
+b { display: inline-block; width: 210px; text-align: left; }
+input {
+    float:right;
+  }

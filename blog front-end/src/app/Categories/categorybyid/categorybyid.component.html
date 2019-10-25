@@ -1,0 +1,14 @@
+<form (submit)="clear()" ngNativeValidate>
+    <h1>Category Detail</h1>
+    <div class="container">
+    <div >
+     <b >Category ID </b> <br> <input type="text" id="cat"  [(ngModel)]="mess._id" name="id"  readonly>
+    </div>
+    <div >
+     <b>Category TYPE </b> <br> <input type="text" id="type"  [(ngModel)]="mess.category" name="type"  readonly>
+    </div>
+    <div>
+      <button type="submit" id="submit">Clear</button>
+    </div>
+  </div>
+  </form>

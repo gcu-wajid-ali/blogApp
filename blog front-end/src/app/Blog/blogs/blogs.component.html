@@ -1,0 +1,24 @@
+
+  <div class="col-md-6">
+    <h2> Blog Details</h2>
+    <button class="btn btn-danger" routerLink='/addblog'> Add Blog</button>
+    <table class="table table-striped" cellspacing="15">
+      <thead>
+      <tr>
+        <th>Author</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Action</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr *ngFor="let user of mess">
+        <td><button class="btn btn-danger" (click)="viewblog(user)">{{user.author}}</button></td>
+        <td>{{user.title}}</td>
+        <td>{{user.description}}</td>
+        <td><button class="btn btn-danger" (click)="deleteblog(user)"> Delete</button>
+          <button class="btn btn-danger" (click)="editblog(user)" style="margin-left: 20px;"> Edit</button></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>

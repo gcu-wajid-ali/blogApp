@@ -1,0 +1,24 @@
+<form (submit)="adduser($event)" ngNativeValidate>
+  <h1>Add New User</h1>
+  <div class="container">
+  <div>
+    <input type="text" autocomplete="off" placeholder="admin or user" id="type" required>
+  </div>
+  <div>
+    <input type="text" autocomplete="off" placeholder="Username" id="username" required>
+  </div>
+  <div>
+      <input type="email" autocomplete="off" placeholder="Email" id="email" required>
+  </div>
+  <div>
+    <input type="password" autocomplete="off" placeholder="Password" id="password" required>
+  </div>
+  <div>
+    <button type="submit" id="submit" required>Submit</button>
+  </div>
+</div>
+</form>
+
+
+<h4>{{mess}}</h4>
+

@@ -1,0 +1,15 @@
+<hr>
+<h2>Blog By Category</h2>
+<br>
+<hr>
+
+<div class="card" *ngFor='let blogs of mess'>
+  
+   <div *ngFor='let blog of blogs'>
+  <h3>Created At:  {{blog.date}}</h3>
+  <a routerLink="/BlogDetail/{{blog._id}}"><h2>Blog Title:  {{blog.title}}</h2></a>
+ <h4>Description:  {{blog.description}}</h4>
+ <h5>Author:  {{blog.author}}</h5>
+ <hr>
+   </div>
+ </div>

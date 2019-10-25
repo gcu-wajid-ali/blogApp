@@ -1,0 +1,36 @@
+<!-- <h1>All Users</h1>
+<table style="width:60%">
+    <tr>
+      <th>ID</th>
+      <th>Username</th> 
+     
+    </tr>
+    <tr *ngFor="let m of mess">
+      <td>{{m._id}}</td>
+      <td>{{m.username}}</td>
+    </tr>
+    
+  </table> -->
+
+
+  <div class="col-md-6">
+    <h2>Blog Categories </h2>
+    <button class="btn btn-danger" routerLink='/addcategory'> Add Category</button>
+    <table class="table table-striped" cellspacing="15">
+      <thead>
+      <tr>
+       <th>ID</th>
+        <th>Category</th>
+        <th>Action</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr *ngFor="let user of mess">
+        <td>{{user._id}}</td>
+        <td><button class="btn btn-danger" (click)="viewcat(user)">{{user.category}}</button></td>        
+        <td><button class="btn btn-danger" (click)="delcat(user)"> Delete</button>
+          <button class="btn btn-danger" (click)="editcat(user)" style="margin-left: 20px;"> Edit</button></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>

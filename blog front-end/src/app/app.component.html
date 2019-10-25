@@ -1,0 +1,30 @@
+<!--The content below is only a placeholder and can be replaced.-->
+<div style="text-align:center">
+  <h1>
+  </h1>
+</div>
+<!-- <button routerLink = "web"  style="float: right;">
+| Public Web |
+</button>
+<button  routerLink = "admin"  style="float: right;">
+  | Admin Panel |
+</button> -->
+
+
+<div class="navbar">
+  <a routerLink = "web">Public Web</a>
+  <div class="dropdown">
+    <button class="dropbtn">Admin Panel
+      <i class="fa fa-caret-down"></i>
+    </button>
+    <div class="dropdown-content">
+      <a routerLink='adminlogin' >Login</a>
+      <a routerLink='users' >Users</a>
+      <a routerLink='category' >Categories</a>
+      <a routerLink='blogs' >Blogs</a>
+      <a routerLink='logout' >Logout</a>
+    </div>
+  </div> 
+</div>
+
+<router-outlet></router-outlet>

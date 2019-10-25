@@ -1,0 +1,29 @@
+<form (submit)="signin($event)" ngNativeValidate>
+  <h1>Sign In</h1>
+  <div class="container">
+  <div>
+      <input type="email" autocomplete="off" placeholder="Email" id="emai"  required/>
+  </div>
+  <div>
+    <input type="password" autocomplete="off" placeholder="Password" id="passwor" required/>
+  </div>
+  <div>
+    <button type="submit" id="submit">Submit</button>
+  </div>
+</div>
+</form>
+
+<div>
+  <span *ngIf="mess=='Login';then condition1 else condition2"></span>
+  
+  <ng-template #condition1>
+    <h4>You Logged in</h4>
+    
+  </ng-template>
+  <ng-template #condition2> <h4>{{mess}}</h4></ng-template>
+</div>
+
+
+
+
+
